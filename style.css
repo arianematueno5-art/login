@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #f1f1f1;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.container{
+    display: flex;
+    width: 500px;
+    height: 300px;
+    background: white;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* partie gauche */
+.form-container{
+    flex-direction: column;
+    display: flex;
+    width: 50%;
+    padding: 50px;
+}
+.form-container h2{
+    background-color: white;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+.form-container input{
+    margin-bottom: 10px;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    background:#e8e3e3;
+}
+
+.forgot{
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #000;
+    text-decoration: none;
+}
+.btn-login{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.btn-login:hover{
+    background-color: #ff3a1a;
+}
+
+/* partie droite */
+.welcome-container{
+    flex-direction: row;
+    display: flex;
+    width: 50%;
+    padding: 50px;
+    background: linear-gradient(135deg, #fa482d, rgb(245, 44, 171));
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.welcome-container h2{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.welcome-container p{
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: white;
+}
+
+.btn-registrer{
+    padding: 10px 30px;
+    border-radius: 20px;
+    border: 2px solid white;
+    font-weight: bold;
+    color: white;
+    background: transparent;
+    cursor: pointer;
+}
+.btn-registrer:hover{
+    background: white;
+    color: #ff4b2b;
+}
+
+/* responsive */
+@media(max-width: 768px){
+    .container{
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+    }
+
+    .form-container,
+    .welcome-container{
+        width: 80%;
+    }
+}
+    
+}
